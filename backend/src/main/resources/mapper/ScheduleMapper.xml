@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.example.hospital.mapper.ScheduleMapper">
+    <resultMap id="BaseResultMap" type="com.example.hospital.entity.Schedule">
+        <id column="id" property="id"/>
+        <result column="doctor_id" property="doctorId"/>
+        <result column="date" property="date"/>
+        <result column="time_slot" property="timeSlot"/>
+        <result column="total_quota" property="totalQuota"/>
+        <result column="remaining_quota" property="remainingQuota"/>
+        <result column="status" property="status"/>
+        <result column="created_at" property="createdAt"/>
+        <result column="updated_at" property="updatedAt"/>
+    </resultMap>
+
+    <select id="findById" resultMap="BaseResultMap">
+        SELECT * FROM schedule WHERE id = #{id}
+    </select>
+
+    <insert id="insert" parameterType="com.example.hospital.entity.Schedule">
+        INSERT INTO schedule (doctor_id, date, time_slot, total_quota, remaining_quota, status)
+        VALUES (#{doctorId}, #{date}, #{timeSlot}, #{totalQuota}, #{remainingQuota}, #{status})
+    </insert>
+
+    <update id="update" parameterType="com.example.hospital.entity.Schedule">
+        UPDATE schedule SET
+        doctor_id = #{doctorId},
+        date = #{date},
+        time_slot = #{timeSlot},
+        total_quota = #{totalQuota},
+        remaining_quota = #{remainingQuota},
+        status = #{status}
+        WHERE id = #{id}
+    </update>
+
+    <delete id="deleteById">
+        DELETE FROM schedule WHERE id = #{id}
+    </delete>
+
+    <select id="findByDoctorId" resultMap="BaseResultMap">
+        SELECT * FROM schedule WHERE doctor_id = #{doctorId} AND status = 1 ORDER BY date, time_slot
+    </select>
+
+    <select id="findByDoctorIdAndDate" resultMap="BaseResultMap">
+        SELECT * FROM schedule WHERE doctor_id = #{doctorId} AND date = #{date} AND status = 1
+    </select>
+
+    <select id="findByDate" resultMap="BaseResultMap">
+        SELECT * FROM schedule WHERE date = #{date} AND status = 1
+    </select>
+
+    <update id="updateRemainingQuota">
+        UPDATE schedule SET remaining_quota = #{remainingQuota} WHERE id = #{id}
+    </update>
+
+    <select id="count" resultType="java.lang.Long">
+        SELECT COUNT(*) FROM schedule WHERE status = 1
+    </select>
+</mapper>

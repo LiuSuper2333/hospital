@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.example.hospital.mapper.AppointmentMapper">
+    <resultMap id="BaseResultMap" type="com.example.hospital.entity.Appointment">
+        <id column="id" property="id"/>
+        <result column="user_id" property="userId"/>
+        <result column="doctor_id" property="doctorId"/>
+        <result column="schedule_id" property="scheduleId"/>
+        <result column="status" property="status"/>
+        <result column="appointment_time" property="appointmentTime"/>
+        <result column="visit_time" property="visitTime"/>
+        <result column="created_at" property="createdAt"/>
+        <result column="updated_at" property="updatedAt"/>
+    </resultMap>
+
+    <select id="findById" resultMap="BaseResultMap">
+        SELECT * FROM appointment WHERE id = #{id}
+    </select>
+
+    <insert id="insert" parameterType="com.example.hospital.entity.Appointment">
+        INSERT INTO appointment (user_id, doctor_id, schedule_id, status, appointment_time)
+        VALUES (#{userId}, #{doctorId}, #{scheduleId}, #{status}, #{appointmentTime})
+    </insert>
+
+    <update id="update" parameterType="com.example.hospital.entity.Appointment">
+        UPDATE appointment SET
+        user_id = #{userId},
+        doctor_id = #{doctorId},
+        schedule_id = #{scheduleId},
+        status = #{status},
+        appointment_time = #{appointmentTime},
+        visit_time = #{visitTime}
+        WHERE id = #{id}
+    </update>
+
+    <delete id="deleteById">
+        DELETE FROM appointment WHERE id = #{id}
+    </delete>
+
+    <select id="findByUserId" resultMap="BaseResultMap">
+        SELECT * FROM appointment WHERE user_id = #{userId} ORDER BY created_at DESC
+    </select>
+
+    <select id="findByDoctorId" resultMap="BaseResultMap">
+        SELECT * FROM appointment WHERE doctor_id = #{doctorId} ORDER BY created_at DESC
+    </select>
+
+    <select id="findByDoctorIdAndDate" resultMap="BaseResultMap">
+        SELECT a.* FROM appointment a
+        JOIN schedule s ON a.schedule_id = s.id
+        WHERE a.doctor_id = #{doctorId} AND s.date = #{date} AND a.status = 0
+        ORDER BY s.time_slot
+    </select>
+
+    <select id="findAll" resultMap="BaseResultMap">
+        SELECT * FROM appointment ORDER BY created_at DESC
+    </select>
+
+    <select id="findByStatus" resultMap="BaseResultMap">
+        SELECT * FROM appointment WHERE status = #{status} ORDER BY created_at DESC
+    </select>
+
+    <select id="count" resultType="java.lang.Long">
+        SELECT COUNT(*) FROM appointment
+    </select>
+
+    <select id="countByStatus" resultType="java.lang.Long">
+        SELECT COUNT(*) FROM appointment WHERE status = #{status}
+    </select>
+
+    <select id="findRecentAppointments" resultMap="BaseResultMap">
+        SELECT * FROM appointment WHERE created_at >= DATE_SUB(NOW(), INTERVAL #{days} DAY) ORDER BY created_at DESC
+    </select>
+
+    <select id="findByDepartmentId" resultMap="BaseResultMap">
+        SELECT a.* FROM appointment a
+        JOIN doctor d ON a.doctor_id = d.id
+        WHERE d.department_id = #{departmentId}
+        ORDER BY a.created_at DESC
+    </select>
+</mapper>

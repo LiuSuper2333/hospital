@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="SqlDataSourceStorage">
+    <option name="dataSources">
+      <list>
+        <State>
+          <option name="id" value="1342a981-8de3-48c0-a638-3178a6b551e9" />
+          <option name="name" value="hospital" />
+          <option name="urls">
+            <array>
+              <option value="file://$PROJECT_DIR$/hospital.sql" />
+            </array>
+          </option>
+        </State>
+      </list>
+    </option>
+  </component>
+</project>

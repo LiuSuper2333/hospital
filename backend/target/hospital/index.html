@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>医院挂号预约系统</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            text-align: center;
+            padding: 50px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            color: white;
+        }
+        .container {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            padding: 40px;
+            border-radius: 16px;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+        p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            opacity: 0.9;
+        }
+        .api-info {
+            background: rgba(0, 0, 0, 0.2);
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 20px;
+        }
+        .api-info code {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 4px 8px;
+            border-radius: 4px;
+        }
+        .tips {
+            margin-top: 30px;
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🏥 医院挂号预约系统</h1>
+        <p>后端服务已成功启动！</p>
+        
+        <div class="api-info">
+            <h3>API 接口地址</h3>
+            <p><code>http://localhost:8080/api/</code></p>
+            <p style="font-size: 0.9rem; margin-top: 10px;">
+                示例接口：<br>
+                <code>GET /api/department</code> - 获取科室列表<br>
+                <code>POST /api/user/login</code> - 用户登录
+            </p>
+        </div>
+        
+        <div class="tips">
+            <p>💡 提示：前端页面请访问 <code>http://localhost:8081</code></p>
+            <p>确保已启动前端开发服务器：<code>npm run dev</code></p>
+        </div>
+    </div>
+</body>
+</html>
