@@ -101,36 +101,22 @@ export default {
   methods: {
     async loadAppointments() {
       try {
-        this.appointments = await appointmentAPI.getAll()
-        await this.loadRelatedData()
+        const [appointments, users, doctors, schedules] = await Promise.all([
+          appointmentAPI.getAll(),
+          userAPI.getAll(),
+          doctorAPI.getAll(),
+          scheduleAPI.getAll()
+        ])
+        
+        this.appointments = appointments || []
+        users.forEach(u => { this.userMap[u.id] = u })
+        doctors.forEach(d => { this.doctorMap[d.id] = d })
+        schedules.forEach(s => { this.scheduleMap[s.id] = s })
       } catch (e) {
-        this.$message.error('加载预约列表失败')
-      }
-    },
-    async loadRelatedData() {
-      const userIds = [...new Set(this.appointments.map(a => a.userId))]
-      const doctorIds = [...new Set(this.appointments.map(a => a.doctorId))]
-      const scheduleIds = [...new Set(this.appointments.map(a => a.scheduleId))]
-      
-      for (const id of userIds) {
-        try {
-          const user = await userAPI.getById(id)
-          this.userMap[id] = user
-        } catch (e) {}
-      }
-      
-      for (const id of doctorIds) {
-        try {
-          const doctor = await doctorAPI.getById(id)
-          this.doctorMap[id] = doctor
-        } catch (e) {}
-      }
-      
-      for (const id of scheduleIds) {
-        try {
-          const schedule = await scheduleAPI.getById(id)
-          this.scheduleMap[id] = schedule
-        } catch (e) {}
+        this.appointments = []
+        this.userMap = {}
+        this.doctorMap = {}
+        this.scheduleMap = {}
       }
     },
     formatAppointments(appointments) {
@@ -183,7 +169,8 @@ export default {
         content += `${a.id},${a.patientName},${a.doctorName},${a.date},${a.timeSlot},${this.getStatusText(a.status)}\n`
       })
       
-      const blob = new Blob([content], { type: 'text/csv;charset=utf-8;' })
+      const BOM = '\uFEFF'
+      const blob = new Blob([BOM + content], { type: 'text/csv;charset=utf-8;' })
       const link = document.createElement('a')
       link.href = URL.createObjectURL(blob)
       link.download = `预约列表_${new Date().toLocaleDateString()}.csv`

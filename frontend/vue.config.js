@@ -4,7 +4,10 @@ module.exports = {
     proxy: {
       '/api': {
         target: 'http://localhost:8080',
-        changeOrigin: true
+        changeOrigin: true,
+        pathRewrite: {
+          '^/api': '/hospital/api'
+        }
       }
     }
   }

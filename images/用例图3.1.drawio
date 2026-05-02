@@ -1,0 +1,327 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="第 1 页" id="_QVjehBNX4KKrUCgWScl">
+    <mxGraphModel dx="667" dy="341" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Wz5R32ZUdnmhg9wQWOj2-15" edge="1" parent="1" source="Wz5R32ZUdnmhg9wQWOj2-1" style="rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;edgeStyle=orthogonalEdgeStyle;" target="Wz5R32ZUdnmhg9wQWOj2-2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="60" y="30" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wz5R32ZUdnmhg9wQWOj2-16" edge="1" parent="1" source="Wz5R32ZUdnmhg9wQWOj2-1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" target="Wz5R32ZUdnmhg9wQWOj2-3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="60" y="90" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wz5R32ZUdnmhg9wQWOj2-17" edge="1" parent="1" source="Wz5R32ZUdnmhg9wQWOj2-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" target="Wz5R32ZUdnmhg9wQWOj2-5">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="60" y="150" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wz5R32ZUdnmhg9wQWOj2-18" edge="1" parent="1" source="Wz5R32ZUdnmhg9wQWOj2-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="Wz5R32ZUdnmhg9wQWOj2-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Wz5R32ZUdnmhg9wQWOj2-19" edge="1" parent="1" source="Wz5R32ZUdnmhg9wQWOj2-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" target="Wz5R32ZUdnmhg9wQWOj2-7">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="60" y="250" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wz5R32ZUdnmhg9wQWOj2-20" edge="1" parent="1" source="Wz5R32ZUdnmhg9wQWOj2-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" target="Wz5R32ZUdnmhg9wQWOj2-12">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="60" y="310" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wz5R32ZUdnmhg9wQWOj2-21" edge="1" parent="1" source="Wz5R32ZUdnmhg9wQWOj2-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" target="Wz5R32ZUdnmhg9wQWOj2-11">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="60" y="360" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wz5R32ZUdnmhg9wQWOj2-22" edge="1" parent="1" source="Wz5R32ZUdnmhg9wQWOj2-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" target="Wz5R32ZUdnmhg9wQWOj2-10">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="60" y="420" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wz5R32ZUdnmhg9wQWOj2-27" edge="1" parent="1" source="Wz5R32ZUdnmhg9wQWOj2-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" target="Wz5R32ZUdnmhg9wQWOj2-6">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="60" y="170" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wz5R32ZUdnmhg9wQWOj2-1" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="患者" vertex="1">
+          <mxGeometry height="60" width="40" x="40" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="Wz5R32ZUdnmhg9wQWOj2-2" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="查询医生&lt;font class=&quot;__Cici__translate__ __Cici_translate_similar_text_content__&quot;&gt;&lt;font class=&quot;__Cici_translate_origin_node__&quot; style=&quot;display: none;&quot;&gt;个人信息管理&lt;/font&gt;&lt;font class=&quot;__Cici_translate_translated_inject_node__&quot; style=&quot;display: inline-block;&quot;&gt;&lt;span&gt;个人信息管理&lt;/span&gt;&lt;/font&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="140" x="180" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="Wz5R32ZUdnmhg9wQWOj2-3" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="查看排班" vertex="1">
+          <mxGeometry height="40" width="130" x="185" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="Wz5R32ZUdnmhg9wQWOj2-29" edge="1" parent="1" source="Wz5R32ZUdnmhg9wQWOj2-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=1;entryDx=0;entryDy=0;dashed=1;curved=1;" target="Wz5R32ZUdnmhg9wQWOj2-6">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="350" y="200" />
+              <mxPoint x="350" y="184" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wz5R32ZUdnmhg9wQWOj2-36" connectable="0" parent="Wz5R32ZUdnmhg9wQWOj2-29" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="《 include 》" vertex="1">
+          <mxGeometry relative="1" x="-0.1647" y="3" as="geometry">
+            <mxPoint x="5" y="13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wz5R32ZUdnmhg9wQWOj2-4" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="取消预约&lt;font class=&quot;__Cici__translate__ __Cici_translate_similar_text_content__&quot;&gt;&lt;font class=&quot;__Cici_translate_origin_node__&quot; style=&quot;display: none;&quot;&gt;查看排班&lt;/font&gt;&lt;font class=&quot;__Cici_translate_translated_inject_node__&quot; style=&quot;display: inline-block;&quot;&gt;&lt;span&gt;查看排班&lt;/span&gt;&lt;/font&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="130" x="185" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="Wz5R32ZUdnmhg9wQWOj2-5" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="查看预约记录" vertex="1">
+          <mxGeometry height="40" width="130" x="190" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="Wz5R32ZUdnmhg9wQWOj2-30" edge="1" parent="1" source="Wz5R32ZUdnmhg9wQWOj2-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;dashed=1;" target="Wz5R32ZUdnmhg9wQWOj2-9">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="480" y="170" />
+              <mxPoint x="480" y="100" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wz5R32ZUdnmhg9wQWOj2-33" connectable="0" parent="Wz5R32ZUdnmhg9wQWOj2-30" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="《 include 》&lt;font class=&quot;__Cici__translate__&quot; data-translating=&quot;true&quot;&gt;&lt;font class=&quot;__Cici_translate_origin_node__&quot; style=&quot;display: none;&quot;&gt;《 include 》&lt;/font&gt;&lt;font class=&quot;__Cici_translate_loading__&quot; style=&quot;display: inline-block;&quot;&gt;&lt;i class=&quot;__Cici_translate_loading_inner__&quot;&gt;&lt;/i&gt;&lt;/font&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.0417" y="-4" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wz5R32ZUdnmhg9wQWOj2-31" edge="1" parent="1" source="Wz5R32ZUdnmhg9wQWOj2-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;dashed=1;" target="Wz5R32ZUdnmhg9wQWOj2-24">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Wz5R32ZUdnmhg9wQWOj2-34" connectable="0" parent="Wz5R32ZUdnmhg9wQWOj2-31" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="《 include 》&lt;font class=&quot;__Cici__translate__ __Cici_translate_similar_text_content__&quot;&gt;&lt;font class=&quot;__Cici_translate_origin_node__&quot; style=&quot;display: none;&quot;&gt;《 include 》&lt;/font&gt;&amp;nbsp;&lt;/font&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.3042" y="-3" as="geometry">
+            <mxPoint y="7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wz5R32ZUdnmhg9wQWOj2-32" edge="1" parent="1" source="Wz5R32ZUdnmhg9wQWOj2-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;dashed=1;" target="Wz5R32ZUdnmhg9wQWOj2-25">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="479" y="250" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wz5R32ZUdnmhg9wQWOj2-35" connectable="0" parent="Wz5R32ZUdnmhg9wQWOj2-32" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="《 include 》" vertex="1">
+          <mxGeometry relative="1" x="-0.1004" y="10" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wz5R32ZUdnmhg9wQWOj2-6" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="预约挂号&lt;font class=&quot;__Cici__translate__ __Cici_translate_similar_text_content__&quot;&gt;&lt;font class=&quot;__Cici_translate_origin_node__&quot; style=&quot;display: none;&quot;&gt;预约挂号&lt;/font&gt; &lt;font class=&quot;__Cici_translate_translated_inject_node__&quot; style=&quot;display: inline-block;&quot;&gt;&lt;span&gt;预约挂号&lt;/span&gt;&lt;/font&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="130" x="349" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="Wz5R32ZUdnmhg9wQWOj2-7" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="个人信息管理" vertex="1">
+          <mxGeometry height="40" width="130" x="185" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="Wz5R32ZUdnmhg9wQWOj2-9" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="验证登录状态" vertex="1">
+          <mxGeometry height="40" width="130" x="530" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Wz5R32ZUdnmhg9wQWOj2-62" edge="1" parent="1" source="Wz5R32ZUdnmhg9wQWOj2-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;endArrow=block;endFill=0;curved=1;" target="Wz5R32ZUdnmhg9wQWOj2-61">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="234" y="440" />
+              <mxPoint x="234" y="494" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wz5R32ZUdnmhg9wQWOj2-10" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="患者登录&lt;font class=&quot;__Cici__translate__ __Cici_translate_similar_text_content__&quot;&gt;&lt;font class=&quot;__Cici_translate_origin_node__&quot; style=&quot;display: none;&quot;&gt;hua&lt;/font&gt;&lt;font class=&quot;__Cici_translate_translated_inject_node__&quot; style=&quot;display: inline-block;&quot;&gt;&lt;span&gt;hua&lt;/span&gt;&lt;/font&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="130" x="185" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="Wz5R32ZUdnmhg9wQWOj2-11" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="查询科室" vertex="1">
+          <mxGeometry height="40" width="130" x="185" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="Wz5R32ZUdnmhg9wQWOj2-12" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="注册" vertex="1">
+          <mxGeometry height="40" width="130" x="185" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="Wz5R32ZUdnmhg9wQWOj2-65" edge="1" parent="1" source="Wz5R32ZUdnmhg9wQWOj2-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;curved=1;" target="Wz5R32ZUdnmhg9wQWOj2-38">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="620" y="420" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wz5R32ZUdnmhg9wQWOj2-66" edge="1" parent="1" source="Wz5R32ZUdnmhg9wQWOj2-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" target="Wz5R32ZUdnmhg9wQWOj2-52">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="620" y="250" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wz5R32ZUdnmhg9wQWOj2-67" edge="1" parent="1" source="Wz5R32ZUdnmhg9wQWOj2-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" target="Wz5R32ZUdnmhg9wQWOj2-46">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="620" y="320" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wz5R32ZUdnmhg9wQWOj2-68" edge="1" parent="1" source="Wz5R32ZUdnmhg9wQWOj2-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" target="Wz5R32ZUdnmhg9wQWOj2-48">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="620" y="386" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wz5R32ZUdnmhg9wQWOj2-69" edge="1" parent="1" source="Wz5R32ZUdnmhg9wQWOj2-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" target="Wz5R32ZUdnmhg9wQWOj2-49">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="620" y="454" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wz5R32ZUdnmhg9wQWOj2-70" edge="1" parent="1" source="Wz5R32ZUdnmhg9wQWOj2-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" target="Wz5R32ZUdnmhg9wQWOj2-50">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="620" y="522" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wz5R32ZUdnmhg9wQWOj2-71" edge="1" parent="1" source="Wz5R32ZUdnmhg9wQWOj2-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" target="Wz5R32ZUdnmhg9wQWOj2-51">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="620" y="590" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wz5R32ZUdnmhg9wQWOj2-72" edge="1" parent="1" source="Wz5R32ZUdnmhg9wQWOj2-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" target="Wz5R32ZUdnmhg9wQWOj2-47">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="620" y="660" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wz5R32ZUdnmhg9wQWOj2-54" edge="1" parent="1" source="Wz5R32ZUdnmhg9wQWOj2-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;curved=1;" target="Wz5R32ZUdnmhg9wQWOj2-43">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="300" y="580" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wz5R32ZUdnmhg9wQWOj2-56" edge="1" parent="1" source="Wz5R32ZUdnmhg9wQWOj2-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;curved=1;" target="Wz5R32ZUdnmhg9wQWOj2-40">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="300" y="630" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wz5R32ZUdnmhg9wQWOj2-58" edge="1" parent="1" source="Wz5R32ZUdnmhg9wQWOj2-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;curved=1;" target="Wz5R32ZUdnmhg9wQWOj2-41">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="300" y="750" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wz5R32ZUdnmhg9wQWOj2-59" edge="1" parent="1" source="Wz5R32ZUdnmhg9wQWOj2-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" target="Wz5R32ZUdnmhg9wQWOj2-39">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="300" y="565" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wz5R32ZUdnmhg9wQWOj2-60" edge="1" parent="1" source="Wz5R32ZUdnmhg9wQWOj2-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" target="Wz5R32ZUdnmhg9wQWOj2-37">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="300" y="627" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wz5R32ZUdnmhg9wQWOj2-14" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="医生&lt;font class=&quot;__Cici__translate__ __Cici_translate_similar_text_content__&quot;&gt;&lt;font class=&quot;__Cici_translate_origin_node__&quot; style=&quot;display: none;&quot;&gt;患者&lt;/font&gt;&lt;font class=&quot;__Cici_translate_translated_inject_node__&quot; style=&quot;display: inline-block;&quot;&gt;&lt;span&gt;患者&lt;/span&gt;&lt;/font&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="40" x="280" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="Wz5R32ZUdnmhg9wQWOj2-24" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="检查号源" vertex="1">
+          <mxGeometry height="40" width="130" x="539" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="Wz5R32ZUdnmhg9wQWOj2-25" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="生成预约单" vertex="1">
+          <mxGeometry height="40" width="130" x="530" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="Wz5R32ZUdnmhg9wQWOj2-37" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="病例录入" vertex="1">
+          <mxGeometry height="40" width="130" x="360" y="607" as="geometry" />
+        </mxCell>
+        <mxCell id="Wz5R32ZUdnmhg9wQWOj2-63" edge="1" parent="1" source="Wz5R32ZUdnmhg9wQWOj2-38" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;curved=1;endArrow=block;endFill=0;" target="Wz5R32ZUdnmhg9wQWOj2-61">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="410" y="420" />
+              <mxPoint x="410" y="494" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wz5R32ZUdnmhg9wQWOj2-38" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="管理员登录" vertex="1">
+          <mxGeometry height="40" width="130" x="400" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="Wz5R32ZUdnmhg9wQWOj2-64" edge="1" parent="1" source="Wz5R32ZUdnmhg9wQWOj2-39" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;curved=1;endArrow=block;endFill=0;" target="Wz5R32ZUdnmhg9wQWOj2-61">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="425" y="550" />
+              <mxPoint x="300" y="550" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wz5R32ZUdnmhg9wQWOj2-39" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="医生登录&lt;font class=&quot;__Cici__translate__ __Cici_translate_similar_text_content__&quot;&gt;&lt;font class=&quot;__Cici_translate_origin_node__&quot; style=&quot;display: none;&quot;&gt;患者登录&lt;/font&gt;&lt;font class=&quot;__Cici_translate_translated_inject_node__&quot; style=&quot;display: inline-block;&quot;&gt;&lt;span&gt;患者登录&lt;/span&gt;&lt;/font&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="130" x="360" y="545" as="geometry" />
+        </mxCell>
+        <mxCell id="Wz5R32ZUdnmhg9wQWOj2-40" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="查看个人排班" vertex="1">
+          <mxGeometry height="40" width="130" x="70" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="Wz5R32ZUdnmhg9wQWOj2-41" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="接诊确认" vertex="1">
+          <mxGeometry height="40" width="130" x="70" y="730" as="geometry" />
+        </mxCell>
+        <mxCell id="Wz5R32ZUdnmhg9wQWOj2-43" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="修改密码&lt;font class=&quot;__Cici__translate__ __Cici_translate_similar_text_content__&quot;&gt;&lt;font class=&quot;__Cici_translate_origin_node__&quot; style=&quot;display: none;&quot;&gt;xi&lt;/font&gt;&lt;font class=&quot;__Cici_translate_translated_inject_node__&quot; style=&quot;display: inline-block;&quot;&gt;&lt;span&gt;xi&lt;/span&gt;&lt;/font&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="130" x="70" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="Wz5R32ZUdnmhg9wQWOj2-44" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="查看预约患者&lt;font class=&quot;__Cici__translate__ __Cici_translate_similar_text_content__&quot;&gt;&lt;font class=&quot;__Cici_translate_origin_node__&quot; style=&quot;display: none;&quot;&gt;查看预约患者&lt;/font&gt;&amp;nbsp;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="130" x="70" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="Wz5R32ZUdnmhg9wQWOj2-46" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="科室管理" vertex="1">
+          <mxGeometry height="40" width="130" x="680" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="Wz5R32ZUdnmhg9wQWOj2-47" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="&quot;系统设置" vertex="1">
+          <mxGeometry height="40" width="130" x="680" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="Wz5R32ZUdnmhg9wQWOj2-48" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="医生管理" vertex="1">
+          <mxGeometry height="40" width="130" x="680" y="366" as="geometry" />
+        </mxCell>
+        <mxCell id="Wz5R32ZUdnmhg9wQWOj2-49" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="排班管理" vertex="1">
+          <mxGeometry height="40" width="130" x="680" y="434" as="geometry" />
+        </mxCell>
+        <mxCell id="Wz5R32ZUdnmhg9wQWOj2-50" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="预约管理" vertex="1">
+          <mxGeometry height="40" width="130" x="680" y="502" as="geometry" />
+        </mxCell>
+        <mxCell id="Wz5R32ZUdnmhg9wQWOj2-51" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="数据统计" vertex="1">
+          <mxGeometry height="40" width="130" x="680" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="Wz5R32ZUdnmhg9wQWOj2-52" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="用户管理" vertex="1">
+          <mxGeometry height="40" width="130" x="680" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="Wz5R32ZUdnmhg9wQWOj2-57" edge="1" parent="1" source="Wz5R32ZUdnmhg9wQWOj2-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.96;entryY=0.562;entryDx=0;entryDy=0;entryPerimeter=0;curved=1;" target="Wz5R32ZUdnmhg9wQWOj2-44">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="300" y="693" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Wz5R32ZUdnmhg9wQWOj2-61" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="登录&lt;font class=&quot;__Cici__translate__ __Cici_translate_similar_text_content__&quot;&gt;&lt;font class=&quot;__Cici_translate_origin_node__&quot; style=&quot;display: none;&quot;&gt;医生登录&lt;/font&gt; &lt;font class=&quot;__Cici_translate_translated_inject_node__&quot; style=&quot;display: inline-block;&quot;&gt;&lt;span&gt;医生登录&lt;/span&gt;&lt;/font&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="130" x="235" y="474" as="geometry" />
+        </mxCell>
+        <mxCell id="Wz5R32ZUdnmhg9wQWOj2-13" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="管理员&lt;font class=&quot;__Cici__translate__ __Cici_translate_similar_text_content__&quot;&gt;&lt;font class=&quot;__Cici_translate_origin_node__&quot; style=&quot;display: none;&quot;&gt;患者&lt;/font&gt;&lt;font class=&quot;__Cici_translate_translated_inject_node__&quot; style=&quot;display: inline-block;&quot;&gt;&lt;span&gt;患者&lt;/span&gt;&lt;/font&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="40" x="600" y="380" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

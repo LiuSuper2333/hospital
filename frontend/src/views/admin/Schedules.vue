@@ -15,7 +15,7 @@
         <el-button type="primary" @click="filterSchedules">筛选</el-button>
       </div>
       
-      <el-table :data="schedules" border>
+      <el-table v-if="schedules.length > 0" :data="schedules" border>
         <el-table-column prop="id" label="ID" />
         <el-table-column prop="doctorName" label="医生" />
         <el-table-column prop="date" label="日期" />
@@ -36,6 +36,10 @@
           </template>
         </el-table-column>
       </el-table>
+      <div v-else class="empty-tip">
+        <i class="fa-solid fa-calendar-days"></i>
+        <p>未查询到班次！</p>
+      </div>
     </el-card>
     
     <el-dialog title="添加排班" :visible.sync="showAddDialog" width="400px">
@@ -75,6 +79,7 @@ export default {
   data() {
     return {
       schedules: [],
+      allSchedules: [],
       doctors: [],
       showAddDialog: false,
       filterDoctor: 0,
@@ -97,11 +102,12 @@ export default {
     async loadSchedules() {
       try {
         const data = await scheduleAPI.getAll()
-        this.schedules = data.map(s => ({
+        this.allSchedules = data.map(s => ({
           ...s,
           doctorName: this.getDoctorName(s.doctorId),
           date: this.formatDate(s.date)
         }))
+        this.schedules = [...this.allSchedules]
       } catch (e) {
         this.$message.error('加载排班列表失败')
       }
@@ -123,7 +129,7 @@ export default {
       return `${date.getFullYear()}-${String(date.getMonth() + 1).padStart(2, '0')}-${String(date.getDate()).padStart(2, '0')}`
     },
     filterSchedules() {
-      let filtered = [...this.schedules]
+      let filtered = [...this.allSchedules]
       if (this.filterDoctor > 0) {
         filtered = filtered.filter(s => s.doctorId === this.filterDoctor)
       }
@@ -206,5 +212,23 @@ export default {
   display: flex;
   gap: 15px;
   margin-bottom: 20px;
+}
+
+.empty-tip {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+  color: #999;
+}
+
+.empty-tip i {
+  font-size: 48px;
+  margin-bottom: 16px;
+}
+
+.empty-tip p {
+  font-size: 14px;
 }
 </style>

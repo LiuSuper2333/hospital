@@ -21,6 +21,7 @@ CREATE TABLE `user` (
     `name` VARCHAR(50) NOT NULL COMMENT '姓名',
     `gender` VARCHAR(10) COMMENT '性别',
     `age` INT COMMENT '年龄',
+    `birth_date` DATE COMMENT '出生日期',
     `phone` VARCHAR(20) NOT NULL COMMENT '手机号',
     `email` VARCHAR(100) COMMENT '邮箱',
     `id_card` VARCHAR(18) COMMENT '身份证号',
@@ -232,18 +233,24 @@ INSERT INTO `schedule` (`doctor_id`, `date`, `time_slot`, `total_quota`, `remain
 (10, DATE_ADD(CURDATE(), INTERVAL 6 DAY), '上午 08:00-12:00', 10, 10, 1);
 
 -- 示例预约数据
-INSERT INTO `appointment` (`user_id`, `doctor_id`, `schedule_id`, `status`, `appointment_time`) VALUES 
--- 先插入一个测试患者
-(1, 1, 1, 0, NOW()),
-(1, 2, 9, 1, DATE_SUB(NOW(), INTERVAL 1 DAY)),
-(1, 5, 34, 2, DATE_SUB(NOW(), INTERVAL 2 DAY));
-
--- 插入测试患者
+-- 先插入测试患者
 INSERT INTO `user` (`username`, `password`, `name`, `gender`, `age`, `phone`, `email`, `address`) VALUES 
 ('testuser', 'e10adc3949ba59abbe56e057f20f883e', '张三', '男', 30, '13812345678', 'zhangsan@example.com', '北京市朝阳区');
 
--- 更新预约记录的user_id
-UPDATE `appointment` SET `user_id` = (SELECT `id` FROM `user` WHERE `username` = 'testuser');
+-- 再插入更多测试患者
+INSERT INTO `user` (`username`, `password`, `name`, `gender`, `age`, `phone`, `email`, `address`) VALUES 
+('patient1', 'e10adc3949ba59abbe56e057f20f883e', '李四', '女', 25, '13812345601', 'lisi@example.com', '上海市浦东新区'),
+('patient2', 'e10adc3949ba59abbe56e057f20f883e', '王五', '男', 35, '13812345602', 'wangwu@example.com', '广州市天河区'),
+('patient3', 'e10adc3949ba59abbe56e057f20f883e', '赵六', '女', 28, '13812345603', 'zhaoliu@example.com', '深圳市南山区'),
+('patient4', 'e10adc3949ba59abbe56e057f20f883e', '钱七', '男', 42, '13812345604', 'qianqi@example.com', '杭州市西湖区');
+
+-- 插入今日的预约数据（doctor1的今日排班是schedule id=1和2）
+INSERT INTO `appointment` (`user_id`, `doctor_id`, `schedule_id`, `status`, `appointment_time`) VALUES 
+(2, 1, 1, 0, NOW()),  -- 张三 预约 doctor1 今日上午
+(3, 1, 1, 0, NOW()),  -- 李四 预约 doctor1 今日上午
+(4, 1, 2, 0, NOW()),  -- 王五 预约 doctor1 今日下午
+(5, 2, 9, 1, DATE_SUB(NOW(), INTERVAL 1 DAY)),  -- 赵六 已就诊
+(2, 5, 34, 2, DATE_SUB(NOW(), INTERVAL 2 DAY));  -- 张三 已取消
 
 -- 示例病历数据
 INSERT INTO `medical_record` (`appointment_id`, `user_id`, `doctor_id`, `symptoms`, `diagnosis`, `advice`) VALUES 

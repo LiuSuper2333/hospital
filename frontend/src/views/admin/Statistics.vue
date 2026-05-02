@@ -3,7 +3,7 @@
     <el-row :gutter="20">
       <el-col :span="6">
         <el-card class="stat-card">
-          <div class="stat-icon">
+          <div class="stat-icon bg-blue">
             <i class="el-icon-calendar-check"></i>
           </div>
           <div class="stat-info">
@@ -14,7 +14,7 @@
       </el-col>
       <el-col :span="6">
         <el-card class="stat-card">
-          <div class="stat-icon">
+          <div class="stat-icon bg-green">
             <i class="el-icon-check-circle"></i>
           </div>
           <div class="stat-info">
@@ -25,7 +25,7 @@
       </el-col>
       <el-col :span="6">
         <el-card class="stat-card">
-          <div class="stat-icon">
+          <div class="stat-icon bg-red">
             <i class="el-icon-x-circle"></i>
           </div>
           <div class="stat-info">
@@ -36,7 +36,7 @@
       </el-col>
       <el-col :span="6">
         <el-card class="stat-card">
-          <div class="stat-icon">
+          <div class="stat-icon bg-orange">
             <i class="el-icon-percentage"></i>
           </div>
           <div class="stat-info">
@@ -172,13 +172,28 @@ export default {
   width: 60px;
   height: 60px;
   border-radius: 50%;
-  background: #f0f2f5;
   display: flex;
   align-items: center;
   justify-content: center;
   margin-right: 20px;
   font-size: 28px;
-  color: #dc3545;
+  color: #fff;
+}
+
+.stat-icon.bg-blue {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.stat-icon.bg-green {
+  background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+}
+
+.stat-icon.bg-red {
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+}
+
+.stat-icon.bg-orange {
+  background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);
 }
 
 .stat-info {

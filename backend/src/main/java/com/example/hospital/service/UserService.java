@@ -14,4 +14,5 @@ public interface UserService {
     void delete(Long id);
     List<User> findAll();
     long count();
+    long countByRole(Integer role);
 }

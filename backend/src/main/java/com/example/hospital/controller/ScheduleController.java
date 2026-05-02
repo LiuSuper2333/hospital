@@ -51,6 +51,12 @@ public class ScheduleController {
         return Response.success("删除成功");
     }
 
+    @GetMapping
+    public Response getAllSchedules() {
+        List<Schedule> schedules = scheduleService.findAll();
+        return Response.success(schedules);
+    }
+
     @GetMapping("/doctor/{doctorId}")
     public Response getSchedulesByDoctor(@PathVariable Long doctorId) {
         List<Schedule> schedules = scheduleService.findByDoctorId(doctorId);

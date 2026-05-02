@@ -7,6 +7,9 @@ public class StatisticsDTO {
     private Long completedAppointments;
     private Long canceledAppointments;
     private Double visitRate;
+    private Long totalPatients;
+    private Long totalDoctors;
+    private Long totalDepartments;
     private List<DailyStats> dailyStats;
     private List<DepartmentStats> departmentStats;
 
@@ -20,6 +23,12 @@ public class StatisticsDTO {
     public void setCanceledAppointments(Long canceledAppointments) { this.canceledAppointments = canceledAppointments; }
     public Double getVisitRate() { return visitRate; }
     public void setVisitRate(Double visitRate) { this.visitRate = visitRate; }
+    public Long getTotalPatients() { return totalPatients; }
+    public void setTotalPatients(Long totalPatients) { this.totalPatients = totalPatients; }
+    public Long getTotalDoctors() { return totalDoctors; }
+    public void setTotalDoctors(Long totalDoctors) { this.totalDoctors = totalDoctors; }
+    public Long getTotalDepartments() { return totalDepartments; }
+    public void setTotalDepartments(Long totalDepartments) { this.totalDepartments = totalDepartments; }
     public List<DailyStats> getDailyStats() { return dailyStats; }
     public void setDailyStats(List<DailyStats> dailyStats) { this.dailyStats = dailyStats; }
     public List<DepartmentStats> getDepartmentStats() { return departmentStats; }

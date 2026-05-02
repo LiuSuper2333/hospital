@@ -52,6 +52,11 @@ public class ScheduleServiceImpl implements ScheduleService {
     }
 
     @Override
+    public List<Schedule> findAll() {
+        return scheduleMapper.findAll();
+    }
+
+    @Override
     public List<Schedule> findByDoctorId(Long doctorId) {
         return scheduleMapper.findByDoctorId(doctorId);
     }

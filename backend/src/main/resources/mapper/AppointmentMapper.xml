@@ -13,6 +13,19 @@
         <result column="updated_at" property="updatedAt"/>
     </resultMap>
 
+    <resultMap id="DetailResultMap" type="com.example.hospital.entity.Appointment" extends="BaseResultMap">
+        <association property="doctor" javaType="com.example.hospital.entity.Doctor">
+            <id column="doctor_id" property="id"/>
+            <result column="doctor_name" property="name"/>
+            <result column="doctor_title" property="title"/>
+        </association>
+        <association property="schedule" javaType="com.example.hospital.entity.Schedule">
+            <id column="schedule_id" property="id"/>
+            <result column="schedule_date" property="date"/>
+            <result column="schedule_time_slot" property="timeSlot"/>
+        </association>
+    </resultMap>
+
     <select id="findById" resultMap="BaseResultMap">
         SELECT * FROM appointment WHERE id = #{id}
     </select>
@@ -37,8 +50,18 @@
         DELETE FROM appointment WHERE id = #{id}
     </delete>
 
-    <select id="findByUserId" resultMap="BaseResultMap">
-        SELECT * FROM appointment WHERE user_id = #{userId} ORDER BY created_at DESC
+    <select id="findByUserId" resultMap="DetailResultMap">
+        SELECT 
+            a.*,
+            d.name as doctor_name,
+            d.title as doctor_title,
+            s.date as schedule_date,
+            s.time_slot as schedule_time_slot
+        FROM appointment a
+        LEFT JOIN doctor d ON a.doctor_id = d.id
+        LEFT JOIN schedule s ON a.schedule_id = s.id
+        WHERE a.user_id = #{userId}
+        ORDER BY a.created_at DESC
     </select>
 
     <select id="findByDoctorId" resultMap="BaseResultMap">
@@ -78,4 +101,23 @@
         WHERE d.department_id = #{departmentId}
         ORDER BY a.created_at DESC
     </select>
-</mapper>
+
+    <select id="findByDateRange" resultMap="BaseResultMap">
+        SELECT * FROM appointment 
+        WHERE DATE(created_at) BETWEEN #{startDate} AND #{endDate}
+        ORDER BY created_at DESC
+    </select>
+
+    <select id="findAllWithDepartment" resultMap="BaseResultMap">
+        SELECT a.* FROM appointment a
+        LEFT JOIN doctor d ON a.doctor_id = d.id
+        LEFT JOIN department dept ON d.department_id = dept.id
+        ORDER BY a.created_at DESC
+    </select>
+
+    <select id="countByDepartmentId" resultType="java.lang.Integer">
+        SELECT COUNT(*) FROM appointment a
+        JOIN doctor d ON a.doctor_id = d.id
+        WHERE d.department_id = #{departmentId}
+    </select>
+}</mapper>

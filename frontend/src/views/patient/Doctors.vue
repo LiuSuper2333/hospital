@@ -12,7 +12,7 @@
             <div class="doctor-card">
               <div class="doctor-header">
                 <div class="doctor-avatar">
-                <i class="fa-solid fa-user"></i>
+                <i class="fa-solid fa-user-doctor"></i>
               </div>
                 <div class="doctor-basic">
                   <div class="doctor-name">{{ doctor.name }}</div>
@@ -110,13 +110,14 @@ export default {
   width: 60px;
   height: 60px;
   border-radius: 50%;
-  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background: #e8f4f8;
+  border: 2px solid #15B9AA;
   display: flex;
   align-items: center;
   justify-content: center;
   margin-right: 15px;
-  font-size: 28px;
-  color: white;
+  font-size: 32px;
+  color: #15B9AA;
 }
 
 .doctor-name {
@@ -127,7 +128,7 @@ export default {
 
 .doctor-title {
   font-size: 14px;
-  color: #667eea;
+  color: #15B9AA;
 }
 
 .doctor-info {

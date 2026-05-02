@@ -61,16 +61,14 @@
 </template>
 
 <script>
-import { appointmentAPI, doctorAPI, scheduleAPI } from '../../api'
+import { appointmentAPI } from '../../api'
 
 export default {
   name: 'PatientAppointments',
   data() {
     return {
       activeTab: 'all',
-      appointments: [],
-      doctorMap: {},
-      scheduleMap: {}
+      appointments: []
     }
   },
   async created() {
@@ -95,7 +93,6 @@ export default {
       const user = JSON.parse(localStorage.getItem('user'))
       try {
         this.appointments = await appointmentAPI.getByUser(user.id)
-        await this.loadRelatedData()
       } catch (e) {
         this.$message.error('加载预约列表失败')
       }
@@ -126,15 +123,11 @@ export default {
     },
     formatAppointments(appointments) {
       return appointments.map(a => {
-        const doctorId = a.doctorId || a.doctor_id
-        const scheduleId = a.scheduleId || a.schedule_id
-        const doctor = this.doctorMap[doctorId]
-        const schedule = this.scheduleMap[scheduleId]
         return {
           ...a,
-          doctorName: doctor?.name || '未知',
-          date: schedule?.date ? this.formatDate(schedule.date) : '',
-          timeSlot: schedule?.timeSlot || schedule?.time_slot || ''
+          doctorName: a.doctor?.name || '未知',
+          date: a.schedule?.date ? this.formatDate(a.schedule.date) : '',
+          timeSlot: a.schedule?.timeSlot || ''
         }
       })
     },

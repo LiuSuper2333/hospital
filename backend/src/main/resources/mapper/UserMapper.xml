@@ -8,6 +8,7 @@
         <result column="name" property="name"/>
         <result column="gender" property="gender"/>
         <result column="age" property="age"/>
+        <result column="birth_date" property="birthDate"/>
         <result column="phone" property="phone"/>
         <result column="email" property="email"/>
         <result column="id_card" property="idCard"/>
@@ -30,16 +31,19 @@
     </insert>
 
     <update id="update" parameterType="com.example.hospital.entity.User">
-        UPDATE user SET
-        username = #{username},
-        password = #{password},
-        name = #{name},
-        gender = #{gender},
-        age = #{age},
-        phone = #{phone},
-        email = #{email},
-        id_card = #{idCard},
-        address = #{address}
+        UPDATE user
+        <set>
+            <if test="username != null">username = #{username},</if>
+            <if test="password != null">password = #{password},</if>
+            <if test="name != null">name = #{name},</if>
+            <if test="gender != null">gender = #{gender},</if>
+            <if test="age != null">age = #{age},</if>
+            <if test="birthDate != null">birth_date = #{birthDate},</if>
+            <if test="phone != null">phone = #{phone},</if>
+            <if test="email != null">email = #{email},</if>
+            <if test="idCard != null">id_card = #{idCard},</if>
+            <if test="address != null">address = #{address},</if>
+        </set>
         WHERE id = #{id}
     </update>
 
@@ -52,6 +56,10 @@
     </select>
 
     <select id="count" resultType="java.lang.Long">
+        SELECT COUNT(*) FROM user
+    </select>
+
+    <select id="countByRole" resultType="java.lang.Long">
         SELECT COUNT(*) FROM user
     </select>
 </mapper>

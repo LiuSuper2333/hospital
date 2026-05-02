@@ -5,7 +5,7 @@
       
       <el-form :model="form" ref="form" label-width="120px">
         <el-form-item label="用户名">
-          <el-input v-model="form.username" disabled />
+          <el-input v-model="form.username" />
         </el-form-item>
         <el-form-item label="姓名">
           <el-input v-model="form.name" />
@@ -16,8 +16,14 @@
             <el-option label="女" value="女" />
           </el-select>
         </el-form-item>
-        <el-form-item label="年龄">
-          <el-input v-model="form.age" type="number" />
+        <el-form-item label="出生日期">
+          <el-date-picker
+            v-model="form.birthDate"
+            type="date"
+            placeholder="选择出生日期"
+            value-format="yyyy-MM-dd"
+            :picker-options="pickerOptions"
+          />
         </el-form-item>
         <el-form-item label="手机号">
           <el-input v-model="form.phone" />
@@ -70,10 +76,16 @@ export default {
         name: '',
         gender: '',
         age: '',
+        birthDate: '',
         phone: '',
         email: '',
         idCard: '',
         address: ''
+      },
+      pickerOptions: {
+        disabledDate(time) {
+          return time.getTime() > Date.now()
+        }
       },
       pwdForm: {
         oldPassword: '',
@@ -95,6 +107,7 @@ export default {
           name: data.name,
           gender: data.gender,
           age: data.age,
+          birthDate: data.birthDate || '',
           phone: data.phone,
           email: data.email || '',
           idCard: data.idCard || '',
@@ -107,10 +120,23 @@ export default {
     async updateProfile() {
       const user = JSON.parse(localStorage.getItem('user'))
       try {
-        await userAPI.update(user.id, this.form)
+        const updatedUser = await userAPI.update(user.id, this.form)
         this.$message.success('修改成功')
+        // 更新成功后同步更新localStorage中的用户信息
+        const currentUser = JSON.parse(localStorage.getItem('user'))
+        currentUser.name = updatedUser.name
+        localStorage.setItem('user', JSON.stringify(currentUser))
+        // 触发storage事件，通知其他组件更新
+        window.dispatchEvent(new StorageEvent('storage', {
+          key: 'user',
+          newValue: JSON.stringify(currentUser)
+        }))
+        // 更新成功后重新加载个人信息
+        await this.loadProfile()
       } catch (e) {
-        this.$message.error('修改失败')
+        console.error('修改失败:', e)
+        const errorMsg = e.response?.data?.message || e.message || '修改失败'
+        this.$message.error(errorMsg)
       }
     },
     async changePassword() {

@@ -15,4 +15,5 @@ public interface UserMapper {
     int deleteById(@Param("id") Long id);
     List<User> findAll();
     int count();
+    int countByRole(@Param("role") Integer role);
 }

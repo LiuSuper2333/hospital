@@ -9,10 +9,11 @@
 ## 技术栈
 
 ### 后端技术
-- **框架**: Spring + SpringMVC + MyBatis (SSM)
+- **框架**: Spring 5.0 + SpringMVC + MyBatis-Plus
 - **语言**: Java 8
 - **数据库**: MySQL 5.7+
 - **构建工具**: Maven
+- **工具库**: Hutool、FastJSON、Druid连接池
 
 ### 前端技术
 - **框架**: Vue 2.6.x

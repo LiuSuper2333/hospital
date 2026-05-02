@@ -55,9 +55,17 @@ public class UserController {
 
     @PutMapping("/{id}")
     public Response updateUser(@PathVariable Long id, @RequestBody User user) {
-        user.setId(id);
-        User updated = userService.update(user);
-        return Response.success("更新成功", updated);
+        try {
+            user.setId(id);
+            User updated = userService.update(user);
+            if (updated == null) {
+                return Response.error(404, "用户不存在");
+            }
+            return Response.success("更新成功", updated);
+        } catch (Exception e) {
+            e.printStackTrace();
+            return Response.error(500, "更新失败: " + e.getMessage());
+        }
     }
 
     @DeleteMapping("/{id}")

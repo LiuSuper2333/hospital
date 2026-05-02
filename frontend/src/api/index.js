@@ -1,6 +1,6 @@
 import axios from 'axios'
 
-const baseURL = process.env.NODE_ENV === 'production' ? '/api' : 'http://localhost:8080/hospital/api'
+const baseURL = '/hospital/api'
 
 const service = axios.create({
   baseURL,
@@ -60,6 +60,7 @@ export const scheduleAPI = {
   create: data => service.post('/schedule', data),
   update: (id, data) => service.put(`/schedule/${id}`, data),
   delete: id => service.delete(`/schedule/${id}`),
+  getAll: () => service.get('/schedule'),
   getByDoctor: doctorId => service.get(`/schedule/doctor/${doctorId}`),
   getByDoctorAndDate: (doctorId, date) => service.get(`/schedule/doctor/${doctorId}/date/${date}`),
   getByDate: date => service.get(`/schedule/date/${date}`)

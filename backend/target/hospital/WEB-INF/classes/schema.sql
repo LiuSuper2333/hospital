@@ -131,3 +131,7 @@ INSERT INTO `schedule` (`doctor_id`, `date`, `time_slot`, `total_quota`, `remain
 (3, '2026-05-01', '上午 08:00-12:00', 8, 6),
 (4, '2026-05-02', '上午 08:00-12:00', 10, 10),
 (5, '2026-05-01', '下午 14:00-18:00', 15, 12);
+
+INSERT INTO `user` (`username`, `password`, `name`, `gender`, `age`, `phone`, `email`, `id_card`, `address`) VALUES
+('patient1', 'e10adc3949ba59abbe56e057f20f883e', '张三', '男', 30, '13800138001', 'zhangsan@example.com', '110101199001011234', '北京市朝阳区'),
+('patient2', 'e10adc3949ba59abbe56e057f20f883e', '李四', '女', 28, '13800138002', 'lisi@example.com', '110101199201022345', '北京市海淀区');

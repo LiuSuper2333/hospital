@@ -66,13 +66,39 @@
       :close-on-click-modal="true"
     >
       <div class="notice-content">
+        <div class="notice-actions">
+          <el-button type="primary" size="small" @click="addNotice">添加公告</el-button>
+        </div>
         <div v-for="notice in notices" :key="notice.id" class="notice-item">
           <div class="notice-header">
             <span class="notice-title">{{ notice.title }}</span>
             <span class="notice-date">{{ notice.date }}</span>
+            <div class="notice-ops">
+              <el-button type="text" size="small" @click="editNotice(notice)">编辑</el-button>
+              <el-button type="text" size="small" @click="deleteNotice(notice.id)">删除</el-button>
+            </div>
           </div>
           <div class="notice-body">{{ notice.content }}</div>
         </div>
+      </div>
+    </el-dialog>
+    
+    <!-- 编辑公告弹窗 -->
+    <el-dialog :title="noticeForm.id ? '编辑公告' : '添加公告'" :visible.sync="showEditDialog" width="500px">
+      <el-form :model="noticeForm" ref="noticeFormRef" label-width="80px" :rules="noticeRules">
+        <el-form-item label="标题" prop="title">
+          <el-input v-model="noticeForm.title" placeholder="请输入公告标题" />
+        </el-form-item>
+        <el-form-item label="日期" prop="date">
+          <el-date-picker v-model="noticeForm.date" type="date" value-format="yyyy-MM-dd" placeholder="选择日期" />
+        </el-form-item>
+        <el-form-item label="内容" prop="content">
+          <el-input type="textarea" v-model="noticeForm.content" rows="5" placeholder="请输入公告内容" />
+        </el-form-item>
+      </el-form>
+      <div slot="footer">
+        <el-button @click="showEditDialog = false">取消</el-button>
+        <el-button type="primary" @click="saveNotice">保存</el-button>
       </div>
     </el-dialog>
   </el-container>
@@ -87,6 +113,24 @@ export default {
       activeMenu: '',
       isDark: false,
       showNotice: false,
+      showEditDialog: false,
+      noticeForm: {
+        id: null,
+        title: '',
+        date: '',
+        content: ''
+      },
+      noticeRules: {
+        title: [
+          { required: true, message: '请输入公告标题', trigger: 'blur' }
+        ],
+        date: [
+          { required: true, message: '请选择日期', trigger: 'change' }
+        ],
+        content: [
+          { required: true, message: '请输入公告内容', trigger: 'blur' }
+        ]
+      },
       notices: [
         {
           id: 1,
@@ -151,11 +195,46 @@ export default {
       } else {
         document.body.classList.remove('dark-mode')
       }
+    },
+    addNotice() {
+      this.noticeForm = { id: null, title: '', date: new Date().toISOString().split('T')[0], content: '' }
+      this.showEditDialog = true
+    },
+    editNotice(notice) {
+      this.noticeForm = { ...notice }
+      this.showEditDialog = true
+    },
+    saveNotice() {
+      this.$refs.noticeFormRef.validate((valid) => {
+        if (valid) {
+          if (this.noticeForm.id) {
+            const index = this.notices.findIndex(n => n.id === this.noticeForm.id)
+            if (index !== -1) {
+              this.notices[index] = { ...this.noticeForm }
+            }
+          } else {
+            this.noticeForm.id = Date.now()
+            this.notices.unshift({ ...this.noticeForm })
+          }
+          this.showEditDialog = false
+          this.$message.success('保存成功')
+        }
+      })
+    },
+    deleteNotice(id) {
+      this.$confirm('确定要删除该公告吗？', '提示', {
+        confirmButtonText: '确定',
+        cancelButtonText: '取消'
+      }).then(() => {
+        this.notices = this.notices.filter(n => n.id !== id)
+        this.$message.success('删除成功')
+      })
     }
   }
 }
 </script>
 
+<!-- ========== 样式1：带 scoped，控制当前组件 ========== -->
 <style scoped>
 .header {
   background: rgba(21, 185, 170, 0.9);
@@ -223,29 +302,33 @@ export default {
   background: transparent;
 }
 
-.menu .el-menu-item {
+/* 一级菜单项 - 白色字体 */
+.menu > .el-menu-item {
   margin: var(--spacing-xs) var(--spacing-sm);
   border-radius: var(--radius-md);
   color: #E8E8E8;
 }
 
-.menu .el-menu-item:hover {
+.menu > .el-menu-item:hover {
   background: rgba(21, 185, 170, 0.3);
+  color: #ffffff;
 }
 
-.menu .el-menu-item.is-active {
+.menu > .el-menu-item.is-active {
   background: linear-gradient(135deg, #15B9AA 0%, #0D8A80 100%);
   color: white;
 }
 
+/* 一级菜单submenu标题 - 白色字体 */
 .menu .el-submenu__title {
   margin: var(--spacing-xs) var(--spacing-sm);
   border-radius: var(--radius-md);
-  color: #E8E8E8;
+  color: #ffffff;
 }
 
 .menu .el-submenu__title:hover {
   background: rgba(21, 185, 170, 0.3);
+  color: #ffffff;
 }
 
 .main {
@@ -253,7 +336,7 @@ export default {
   background: var(--bg-light);
 }
 
-.dark-mode & .main {
+.dark-mode .main {
   background: var(--bg-dark);
 }
 
@@ -303,6 +386,13 @@ export default {
   box-shadow: var(--glass-shadow);
 }
 
+.notice-actions {
+  width: 100%;
+  max-width: 700px;
+  margin-bottom: var(--spacing-md);
+  text-align: left;
+}
+
 .notice-header {
   display: flex;
   justify-content: space-between;
@@ -310,6 +400,11 @@ export default {
   margin-bottom: var(--spacing-sm);
   padding-bottom: var(--spacing-sm);
   border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.notice-ops {
+  display: flex;
+  gap: 10px;
 }
 
 .notice-title {
@@ -330,26 +425,37 @@ export default {
   text-align: justify;
 }
 
-.dark-mode & .notice-item {
+.dark-mode .notice-item {
   background: var(--glass-bg-dark);
 }
 
-.dark-mode & .notice-title {
+.dark-mode .notice-title {
   color: var(--primary-light);
 }
 
-.notice-date {
-  font-size: 12px;
-  color: var(--text-secondary);
-}
-
-.notice-body {
-  font-size: 14px;
-  color: var(--text-primary);
-  line-height: 1.8;
-}
-
-.dark-mode & .notice-body {
+.dark-mode .notice-body {
   color: var(--text-dark);
+}
+</style>
+
+<!-- ========== 样式2：无 scoped，专门控制子菜单字体为黑色 ========== -->
+<style>
+/* 
+ * 需求：子菜单（患者管理、医生管理）字体为黑色
+ * 使用全局样式 + !important 确保覆盖 Element UI 默认样式
+ */
+.aside .el-submenu .el-menu-item {
+  color: #333333 !important;
+  background-color: #ffffff !important;
+}
+
+.aside .el-submenu .el-menu-item:hover {
+  background-color: rgba(21, 185, 170, 0.1) !important;
+  color: #000000 !important;
+}
+
+.aside .el-submenu .el-menu-item.is-active {
+  background: linear-gradient(135deg, #15B9AA 0%, #0D8A80 100%) !important;
+  color: white !important;
 }
 </style>

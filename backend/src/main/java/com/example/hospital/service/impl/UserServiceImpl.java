@@ -74,4 +74,9 @@ public class UserServiceImpl implements UserService {
     public long count() {
         return userMapper.count();
     }
+
+    @Override
+    public long countByRole(Integer role) {
+        return userMapper.countByRole(role);
+    }
 }

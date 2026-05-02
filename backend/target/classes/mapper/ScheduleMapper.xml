@@ -37,6 +37,10 @@
         DELETE FROM schedule WHERE id = #{id}
     </delete>
 
+    <select id="findAll" resultMap="BaseResultMap">
+        SELECT * FROM schedule ORDER BY date DESC, time_slot
+    </select>
+
     <select id="findByDoctorId" resultMap="BaseResultMap">
         SELECT * FROM schedule WHERE doctor_id = #{doctorId} AND status = 1 ORDER BY date, time_slot
     </select>

@@ -13,6 +13,7 @@ public interface ScheduleMapper {
     int insert(Schedule schedule);
     int update(Schedule schedule);
     int deleteById(@Param("id") Long id);
+    List<Schedule> findAll();
     List<Schedule> findByDoctorId(@Param("doctorId") Long doctorId);
     List<Schedule> findByDoctorIdAndDate(@Param("doctorId") Long doctorId, @Param("date") Date date);
     List<Schedule> findByDate(@Param("date") Date date);

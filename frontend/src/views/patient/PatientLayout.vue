@@ -116,6 +116,8 @@ export default {
     if (this.isDark) {
       document.body.classList.add('dark-mode')
     }
+    // 监听localStorage变化
+    window.addEventListener('storage', this.handleStorageChange)
   },
   watch: {
     $route(to) {
@@ -126,6 +128,11 @@ export default {
     handleMenuSelect(index) {
       if (this.$route.path !== index) {
         this.$router.push(index)
+      }
+    },
+    handleStorageChange(e) {
+      if (e.key === 'user' && e.newValue) {
+        this.user = JSON.parse(e.newValue)
       }
     },
     logout() {
@@ -141,6 +148,9 @@ export default {
         document.body.classList.remove('dark-mode')
       }
     }
+  },
+  beforeDestroy() {
+    window.removeEventListener('storage', this.handleStorageChange)
   }
 }
 </script>

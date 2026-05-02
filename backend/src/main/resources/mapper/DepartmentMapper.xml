@@ -42,4 +42,14 @@
     <select id="count" resultType="java.lang.Long">
         SELECT COUNT(*) FROM department WHERE status = 1
     </select>
+
+    <select id="countByDepartment" resultType="java.util.Map">
+        SELECT d.name, COUNT(a.id) as count
+        FROM department d
+        LEFT JOIN doctor doc ON d.id = doc.department_id
+        LEFT JOIN appointment a ON doc.id = a.doctor_id AND a.status = 1
+        WHERE d.status = 1
+        GROUP BY d.id, d.name
+        ORDER BY count DESC
+    </select>
 </mapper>

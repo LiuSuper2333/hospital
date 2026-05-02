@@ -9,6 +9,7 @@ public class User {
     private String name;
     private String gender;
     private Integer age;
+    private Date birthDate;
     private String phone;
     private String email;
     private String idCard;
@@ -30,6 +31,8 @@ public class User {
     public void setGender(String gender) { this.gender = gender; }
     public Integer getAge() { return age; }
     public void setAge(Integer age) { this.age = age; }
+    public Date getBirthDate() { return birthDate; }
+    public void setBirthDate(Date birthDate) { this.birthDate = birthDate; }
     public String getPhone() { return phone; }
     public void setPhone(String phone) { this.phone = phone; }
     public String getEmail() { return email; }

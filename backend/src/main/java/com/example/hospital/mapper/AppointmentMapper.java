@@ -22,4 +22,7 @@ public interface AppointmentMapper {
     int countByStatus(@Param("status") Integer status);
     List<Appointment> findRecentAppointments(@Param("days") Integer days);
     List<Appointment> findByDepartmentId(@Param("departmentId") Long departmentId);
+    List<Appointment> findByDateRange(@Param("startDate") Date startDate, @Param("endDate") Date endDate);
+    List<Appointment> findAllWithDepartment();
+    int countByDepartmentId(@Param("departmentId") Long departmentId);
 }
